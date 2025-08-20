@@ -1,0 +1,342 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+body {
+    margin: 0;
+    background-color: #0455BF;
+    font-family: "Plus Jakarta Sans", sans-serif;
+
+}
+
+ul {
+    padding: 0;
+}
+
+#header {
+    width: 100%;
+    background-color: #0455BF;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+}
+
+.font {
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: oblique;
+}
+
+.title {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: grey;
+}
+
+.flex-header {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    align-items: center;
+}
+
+.flex-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.large-box {
+    width: 100%;
+}
+
+.flex-column {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    flex-wrap: nowrap;
+}
+
+h2 {
+    font-weight: 450;
+    font-size: 40px;
+    padding: 0;
+}
+
+#cta h2 {
+
+    margin-top: 0;
+
+}
+
+#hero h3 {
+    font-weight: 400;
+}
+
+
+h3 {
+    font-weight: 450;
+    margin: 0;
+}
+
+.hero {
+    margin-top: 10px;
+    margin-left: 100px;
+    margin-right: 100px;
+    min-height: 97vh;
+    color: white;
+}
+
+#logo-header {
+    /*Cambiar nombre*/
+    margin-top: 20px;
+    margin-left: 20px;
+    width: 250px;
+}
+
+.img-perfil {
+    /*Cambiar nombre*/
+    width: 25px;
+    margin-right: 5px;
+}
+
+#hero-boton {
+    /*Cambiar nombre*/
+    border: 1px solid rgb(255, 255, 255);
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    margin-left: 20px;
+    padding: 7px;
+    padding-left: 15px;
+    padding-right: 15px;
+    color: #0455BF;
+    font-weight: 500;
+}
+
+#hero-boton:hover {
+    color: white;
+    background-color: #0455BF;
+    border: #ffffff 1px solid;
+    transition: 200ms;
+    cursor: pointer;
+}
+
+.form {
+    background-color: rgb(255, 255, 255);
+    border-radius: 30px;
+    color: #0455BF;
+
+    padding: 0px;
+    margin-top: 15px;
+    width: 400px;
+    height: 40px;
+}
+
+.boton {
+    border: 1px solid rgb(255, 255, 255);
+    background-color: #0455BF;
+    border-radius: 20px;
+    color: #ffffff;
+    font-weight: 500;
+    cursor: pointer;
+
+
+    width: 145px;
+    margin-right: 3px;
+    padding: 7px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.boton:hover {
+    color: #0455BF;
+    background-color: white;
+    border: #0455BF 1px solid;
+    transition: 200ms;
+}
+
+.cta {
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 60px;
+    align-items: center;
+}
+
+.img-hero {
+    /*Cambiar nombre*/
+    margin-left: 200px;
+}
+
+.white-bkg {
+    background-color: white;
+    min-height: 100vh;
+    color: black;
+}
+
+.card-order {
+    display: flex;
+    flex-wrap: nowrap
+}
+
+.Card {
+    border: 1px solid grey;
+    border-radius: 20px;
+    width: 300px;
+    height: 270px;
+
+    padding-right: 15px;
+    padding-left: 15px;
+    margin: 30px;
+}
+
+.icon {
+    padding: 10px;
+    background-color: rgb(233, 233, 233);
+    padding: 7px;
+    border-radius: 20px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+#sub-title {
+    font-weight: 400;
+    font-size: 40px;
+}
+
+.list {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+#p-list {
+    margin-left: 5px;
+}
+
+#listContainer {
+    margin-left: 25px;
+
+}
+
+.body-color {
+    min-height: 94vh;
+    color: white;
+}
+
+#h3-title {
+    font-size: 35px;
+    width: 500px;
+
+}
+
+.white-Card {
+    border: 1px solid rgb(255, 255, 255);
+    background-color: #fff;
+    color: black;
+    border-radius: 20px;
+    width: 350px;
+    height: 450px;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+.section3-position {
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    align-items: center;
+}
+
+.big-quote {
+    color: black;
+    font-size: 120px;
+    line-height: 1;
+    max-height: 50px;
+    margin-left: 6px;
+    margin-top: 10px;
+}
+
+.p-Card {
+    margin-top: 55px;
+    margin-bottom: -15px;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 30px;
+    padding-left: 15px;
+    padding-right: 10px;
+}
+
+#strong {
+    font-weight: 400;
+}
+
+#mid {
+    font-weight: 500;
+    font-size: 18px;
+    margin-bottom: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.hiperlink {
+    color: #0455BF;
+    text-decoration: underline;
+}
+
+.hiperlink:hover {
+    cursor: pointer;
+}
+
+#title-grey {
+    color: grey;
+    font-weight: 300;
+}
+
+#h2 {
+    margin: 0;
+    font-size: 30px;
+    width: 350px;
+    margin-left: 20px;
+}
+
+#p {
+    margin-left: 20px;
+}
+
+#boton {
+    margin-left: 20px;
+}
+
+.footer {
+    height: 100px;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.footer-imgs {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-left: 10px;
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+}
+
+#img {
+    margin-left: 200px;
+}
+
+#politicas {
+    font-weight: 600;
+}
